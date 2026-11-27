@@ -1,0 +1,6 @@
+name: ci
+on:
+  - event: git.push
+nodes:
+  hello:
+    with: {run: echo built}
